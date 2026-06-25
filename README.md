@@ -1,7 +1,7 @@
 # ChestScan-AI
 1-line summary: A simple AI tool that detects pneumonia from chest X-rays with ~84% accuracy.
 
-Live Demo (try it here): [ChestScan AI Live Demo](https://7ceb9cb8-6a08-4728-98ea-2cc00eb0222f-00-17swu8lvox4os.spock.replit.dev/)
+Live Demo (try it here): https://7ceb9cb8-6a08-4728-98ea-2cc00eb0222f-00-17swu8lvox4os.spock.replit.dev/)
 
 What it does
 
